@@ -2,7 +2,7 @@
 
 | Version | Download |
 | ------- | -------- |
-| 26.2-35 | [meteor-client-26.1.2.jar](https://github.com/ItsDarexMC/Meteor-Archive/raw/main/meteor/meteor-client-26.2-35.jar)) |
+| 26.2-35 | [meteor-client-26.1.2.jar](https://github.com/ItsDarexMC/Meteor-Archive/raw/main/meteor/meteor-client-26.2-35.jar) |
 | 26.1.2 | [meteor-client-26.1.2.jar](https://github.com/ItsDarexMC/Meteor-Archive/raw/main/meteor/meteor-client-26.1.2.jar) |
 | 1.21.11 | [meteor-client-1.21.11.jar](https://github.com/ItsDarexMC/Meteor-Archive/raw/main/meteor/meteor-client-1.21.11.jar) |
 | 1.21.10 | [meteor-client-1.21.10.jar](https://github.com/ItsDarexMC/Meteor-Archive/raw/main/meteor/meteor-client-1.21.10.jar) |
