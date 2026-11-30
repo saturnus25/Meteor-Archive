@@ -1,5 +1,9 @@
 # Meteor Client
 
+> [!IMPORTANT]
+> This archive has no affiliation with the Meteor Client project. We collect these files and make them available through a public mirror.
+> Use these utilities only in environments where their use is permitted.
+
 | Version | Download |
 | ------- | -------- |
 | 26.2-35 | [meteor-client-26.2-35.jar](./meteor/meteor-client-26.2-35.jar?raw=true) |
